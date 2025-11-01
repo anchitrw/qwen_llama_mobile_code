@@ -1,0 +1,38 @@
+nohup: ignoring input
+LLAMA_SERVER_URL=http://127.0.0.1:10080/v1/chat/completions
+JOBS=10, FPS=1, FRAME_CONCURRENCY=3
+RUN_SCRIPT=/mnt/nvme/mobileDetQwenn/describe_mobile_usenewlocsern1_http.sh
+Logs: /mnt/nvme/mobileDetQwenn/batch_runs_20251028_070215/logs
+Videos:
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_28136_80_conv.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_30926_80_conv.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_30985_80_conv.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_31016_80_conv.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_31078_80_onefp.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_31079_80_conv.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_31153_80_conv.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_31167_80_conv.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_31167_80_onefp.mp4
+  - /mnt/nvme/mobileDetQwenn/videos/mob2n_video_20251007_135756_31223_80_conv.mp4
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_28136_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_30926_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_30985_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_31016_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_31078_80_onefp.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_31079_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_31153_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_31167_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_31167_80_onefp.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:02:15 START mob2n_video_20251007_135756_31223_80_conv.mp4 (fps=1, frame_conc=3)
+2025-10-28 11:09:16 DONE  mob2n_video_20251007_135756_31078_80_onefp.mp4 rc=0
+2025-10-28 11:09:22 DONE  mob2n_video_20251007_135756_31167_80_onefp.mp4 rc=0
+2025-10-28 11:09:32 DONE  mob2n_video_20251007_135756_28136_80_conv.mp4 rc=0
+2025-10-28 11:09:40 DONE  mob2n_video_20251007_135756_31016_80_conv.mp4 rc=0
+2025-10-28 11:10:04 DONE  mob2n_video_20251007_135756_31153_80_conv.mp4 rc=0
+2025-10-28 11:10:07 DONE  mob2n_video_20251007_135756_30926_80_conv.mp4 rc=0
+2025-10-28 11:10:15 DONE  mob2n_video_20251007_135756_30985_80_conv.mp4 rc=0
+2025-10-28 11:10:31 DONE  mob2n_video_20251007_135756_31167_80_conv.mp4 rc=0
+2025-10-28 11:10:38 DONE  mob2n_video_20251007_135756_31223_80_conv.mp4 rc=0
+2025-10-28 11:10:41 DONE  mob2n_video_20251007_135756_31079_80_conv.mp4 rc=0
+
+Batch complete. Per-video logs in: /mnt/nvme/mobileDetQwenn/batch_runs_20251028_070215/logs

@@ -1,0 +1,14 @@
+nohup: ignoring input
+[*] Using HOST=127.0.0.1 PORT=10080
+[*] Starting: /mnt/nvme/mobileDetQwenn/llama.cpp/build/bin/llama-server -m /mnt/nvme/mobileDetQwenn/llama.cpp/build/Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf --mmproj /mnt/nvme/mobileDetQwenn/llama.cpp/build/mmproj-Qwen2.5-VL-7B-Instruct-Q8_0.gguf -ngl 999 -c 1024 -n 64 -t 4 --host 127.0.0.1 --port 10080
+[*] Listening on http://127.0.0.1:10080
+[*] /v1/models OK
+
+Export this for your client/runner:
+  export LLAMA_SERVER_URL="http://127.0.0.1:10080/v1/chat/completions"
+  export TEMPERATURE=0.0   # deterministic
+  export MAX_TOKENS=128
+  export FRAME_CONCURRENCY=3
+
+Server PID: 1394240
+Log: server.log

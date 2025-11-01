@@ -1,0 +1,16 @@
+# Ignore everything in all subfolders
+**/*
+
+# But allow items in repo root
+!/*
+
+# Re-ignore any directories in repo root (so their contents stay ignored)
+*/
+
+# (Optionally) still allow some root files explicitly
+!.gitignore
+!README.md
+!*.py
+!*.sh
+!Dockerfile
+
